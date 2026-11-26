@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Scroodle – pomoc</title>
   <meta name="description" content="Scroodle: zarabiasz minuty scrollowania nawykami, a pingwin Puszek pilnuje limitu. Pomoc i kontakt.">
+  <script>
+    // Phones set to any language other than Polish get the English page
+    // (index.html#pl keeps the Polish one, e.g. from the link on en.html).
+    if (location.hash !== '#pl' && !(navigator.languages || [navigator.language]).some((l) => /^pl\b/i.test(l))) {
+      location.replace('en.html');
+    }
+  </script>
   <link rel="icon" href="icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -51,7 +58,7 @@
 
   <nav>
     <a href="privacy.html">Polityka prywatności</a>
-    <a href="privacy.html#en">Privacy policy (English)</a>
+    <a href="en.html">Help in English</a>
   </nav>
 
   <footer>Scroodle · Mateusz Kosmalski</footer>
